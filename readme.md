@@ -1,53 +1,46 @@
-```
-┌───────────────────────────────────────────────────────────────┐
-│ Welcome to the dev shell, Abhijeet.                          │
-└───────────────────────────────────────────────────────────────┘
+# Abhijeet Gaur
 
-abhijeet@dev:~$ whoami
-Abhijeet Gaur
-Full Stack & Flutter Developer | I like to build and fix stuff
+**Software Engineer** · Backend & Infrastructure
 
-abhijeet@dev:~$ mission
-what isn't broken, needs to be fixed.
+Software Development Engineer at [4way Technologies](https://4waytechnologies.com/), previously at [Volks Energie](https://volksenergie.in/). I focus on backend architecture, API systems, database design, and cloud infrastructure, with an active interest in open-source systems and runtime tooling.
 
-abhijeet@dev:~$ ls -lh
-total 4.0K
--rw-r--r-- 1 abhijeet dev  1.2K Oct 20 08:24 README.md
-drwxr-xr-x 2 abhijeet dev  4.0K Oct 20 08:22 projects
-drwxr-xr-x 6 abhijeet dev  4.0K Oct 20 08:23 src
-drwxr-xr-x 3 abhijeet dev  4.0K Oct 20 08:23 notes.txt
-drwxr-xr-x 1 abhijeet dev  4.0K Oct 20 08:23 your_mom_is_so_fat_the_recursion_never_ends/
+---
 
-abhijeet@dev:~$ system-info --brief
-OS:        Codeverse Linux
-Shell:     curiosity.sh
-Editor:    I wish vim
-Uptime:    since curiosity began
+## Open Source
 
-abhijeet@dev:~$ stack --show
-  Languages:   TypeScript, Dart, PHP, JavaScript
-  Frameworks:  React, Next, Laravel, Node.js, Flutter
-  Databases:   PostgreSQL, MySQL, MongoDB
-  Cloud:       AWS, Docker, Nginx
+I contribute to upstream open-source projects across container orchestration, cloud infrastructure, and AI tooling:
 
-abhijeet@dev:~$ motd
-Remember: curiosity is the most powerful dependency.
+- **[Kubernetes](https://github.com/kubernetes/kubernetes)** — Production-grade container scheduling, orchestration, and automated management.
+- **[LiveKit Agents](https://github.com/livekit/agents)** — Framework for building real-time, multimodal voice and AI agents.
 
-abhijeet@dev:~$ ls
-README.md     projects/     src/     notes.txt
+&rarr; [Browse all upstream contributions](https://github.com/search?q=author%3Aabhijeetgaur-dev+-user%3Aabhijeetgaur-dev+is%3Apr&type=pullrequests)
 
-abhijeet@dev:~$ cat bug_report.txt
-A QA engineer walks into a bar. Orders a beer.
-Orders 0 beers. Orders 99999999 beers. Orders a lizard. Orders -1 beers.
-Orders a beer, and then leaves without paying.
+---
 
-abhijeet@dev:~$ cat notes.txt
-# TODO:
-- Break stuff (gently)
-- Fix what was broken
-- Repeat
+## Selected Projects
 
-abhijeet@dev:~$ exit
-logout
-Connection to dev closed.
-```
+- **[Branch AI](https://github.com/abhijeetgaur-dev/branch-ai)** — Non-linear conversation platform that structures AI responses into expandable knowledge trees with inline branching. Built with React 19, Express 5, TypeScript, PostgreSQL (Prisma), and local RAG embeddings.
+- **[Tender Management System](https://github.com/abhijeetgaur-dev/tender-management-system)** — Procurement and bidding workflow platform handling multi-stage departmental approvals, role-based access control, and asynchronous job processing.
+- **[Gaurbage Theme](https://github.com/abhijeetgaur-dev/gaurbage-theme)** — Tokyo Night inspired high-contrast color theme for VS Code and Antigravity IDE, distributed via [gaurbage.com](https://gaurbage.com/).
+
+---
+
+## Technical Interests
+
+Areas of active reading, benchmarking, and upstream exploration:
+- **Container Runtimes & Orchestration**: Kubernetes controller patterns, declarative reconciliation, and virtualization runtimes (KubeVirt).
+- **Linux Networking & Observability**: eBPF tracing, packet filtering, and kernel bypass mechanics (Cilium).
+- **Distributed Tracing**: OpenTelemetry standards, trace context propagation, and Jaeger backends.
+
+---
+
+## Writing
+
+Technical notes and deep dives published at [gaurbage.com](https://gaurbage.com/):
+- [Understanding Phantom Dependencies in the NPM Ecosystem](https://gaurbage.com/notes/understanding-phantom-dependencies-in-the-npm-ecosystem) — How dependency hoisting and the Node.js require algorithm introduce phantom dependencies, and how pnpm eliminates them.
+
+---
+
+## Connect
+
+[Website](https://gaurbage.com/) · [GitHub](https://github.com/abhijeetgaur-dev) · [LinkedIn](https://www.linkedin.com/in/gaurabhijeet/) · [X / Twitter](https://x.com/abhijeetgaurdev) · [Email](mailto:abhijeetgaur.dev@gmail.com)
