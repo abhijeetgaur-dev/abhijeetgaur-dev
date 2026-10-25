@@ -11,6 +11,7 @@ Software Development Engineer at [4way Technologies](https://4waytechnologies.co
 I contribute to upstream open-source projects across container orchestration, cloud infrastructure, and AI tooling:
 
 - **[Kubernetes](https://github.com/kubernetes/kubernetes)** — Production-grade container scheduling, orchestration, and automated management.
+- **[Meshery](https://github.com/meshery/meshery)** — CNCF cloud-native management plane for collaborative infrastructure design, lifecycle management, and multi-cluster orchestration.
 - **[LiveKit Agents](https://github.com/livekit/agents)** — Framework for building real-time, multimodal voice and AI agents.
 
 &rarr; [Browse all upstream contributions](https://github.com/search?q=author%3Aabhijeetgaur-dev+-user%3Aabhijeetgaur-dev+is%3Apr&type=pullrequests)
@@ -20,7 +21,6 @@ I contribute to upstream open-source projects across container orchestration, cl
 ## Selected Projects
 
 - **[Branch AI](https://github.com/abhijeetgaur-dev/branch-ai)** — Non-linear conversation platform that structures AI responses into expandable knowledge trees with inline branching. Built with React 19, Express 5, TypeScript, PostgreSQL (Prisma), and local RAG embeddings.
-- **[Tender Management System](https://github.com/abhijeetgaur-dev/tender-management-system)** — Procurement and bidding workflow platform handling multi-stage departmental approvals, role-based access control, and asynchronous job processing.
 - **[Gaurbage Theme](https://github.com/abhijeetgaur-dev/gaurbage-theme)** — Tokyo Night inspired high-contrast color theme for VS Code and Antigravity IDE, distributed via [gaurbage.com](https://gaurbage.com/).
 
 ---
