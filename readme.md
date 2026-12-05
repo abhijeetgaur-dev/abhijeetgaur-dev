@@ -1,46 +1,43 @@
-# Abhijeet Gaur
+<p align="center">
+  <img src="./header.svg" alt="Abhijeet Gaur, backend engineer" width="100%">
+</p>
 
-**Software Engineer** · Backend & Infrastructure
+### hi, i'm Abhijeet 👋
 
-Software Development Engineer at [4way Technologies](https://4waytechnologies.com/), previously at [Volks Energie](https://volksenergie.in/). I focus on backend architecture, API systems, database design, and cloud infrastructure, with an active interest in open-source systems and runtime tooling.
+i'm a backend engineer. most of my day goes into APIs, queues and databases, the parts of a system that have to be right. the rest goes into AI: agents, RAG, MCP, and whatever i'm trying to break that week.
 
----
+i also send small fixes to open source projects i use. it's the best way i know to see how really good codebases are put together.
 
-## Open Source
+### 🚢 recently shipped
 
-I contribute to upstream open-source projects across container orchestration, cloud infrastructure, and AI tooling:
+<!-- shipped:start -->
+- **tabloy/keygate**: [fix: claim and queue dunning emails so replicas never send one twice](https://github.com/tabloy/keygate/pull/133) <sub>✅ merged</sub>
+- **kubernetes/kubernetes**: [kubectl: close file in kuberc SavePreference](https://github.com/kubernetes/kubernetes/pull/143381) <sub>✅ merged</sub>
+- **meshery/meshery**: [fix(mesheryctl): align design undeploy invalid-path error with apply and delete](https://github.com/meshery/meshery/pull/22495) <sub>🔍 in review</sub>
+- **livekit/agents**: [feat(cerebras): add qwen-3.8-27b to CerebrasChatModels](https://github.com/livekit/agents/pull/7680) <sub>✅ merged</sub>
+<!-- shipped:end -->
 
-- **[Kubernetes](https://github.com/kubernetes/kubernetes)** — Production-grade container scheduling, orchestration, and automated management.
-- **[Meshery](https://github.com/meshery/meshery)** — CNCF cloud-native management plane for collaborative infrastructure design, lifecycle management, and multi-cluster orchestration.
-- **[LiveKit Agents](https://github.com/livekit/agents)** — Framework for building real-time, multimodal voice and AI agents.
+<sub>this list updates itself every night.</sub>
 
-&rarr; [Browse all upstream contributions](https://github.com/search?q=author%3Aabhijeetgaur-dev+-user%3Aabhijeetgaur-dev+is%3Apr&type=pullrequests)
+### 🛠️ things i've built
 
----
+- **[Branch AI](https://github.com/abhijeetgaur-dev/branch-ai)**: chat with an LLM like a tree, not a line. branch off any answer, chase the side idea, keep the main thread clean. React, Node.js, PostgreSQL and RAG.
+- **[Gaurbage theme](https://github.com/abhijeetgaur-dev/gaurbage-theme)**: a Tokyo Night inspired VS Code theme for people who stare at code at 2am.
+- **[gaurbage.com](https://gaurbage.com/)**: my little corner of the internet, built with Astro.
 
-## Selected Projects
+### 📍 currently
 
-- **[Branch AI](https://github.com/abhijeetgaur-dev/branch-ai)** — Non-linear conversation platform that structures AI responses into expandable knowledge trees with inline branching. Built with React 19, Express 5, TypeScript, PostgreSQL (Prisma), and local RAG embeddings.
-- **[Gaurbage Theme](https://github.com/abhijeetgaur-dev/gaurbage-theme)** — Tokyo Night inspired high-contrast color theme for VS Code and Antigravity IDE, distributed via [gaurbage.com](https://gaurbage.com/).
+- **building:** backend systems at 4 Way Technologies
+- **tinkering with:** my own MCP server, and agents that call real tools
+- **learning:** how big Go codebases are put together (Kubernetes is a good teacher)
+- **listening to:** electronic music, usually too loud
 
----
+### ✍️ writing
 
-## Technical Interests
+<!-- writing:start -->
+- [Understanding Phantom Dependencies in the NPM Ecosystem](https://gaurbage.com/notes/understanding-phantom-dependencies-in-the-npm-ecosystem)
+<!-- writing:end -->
 
-Areas of active reading, benchmarking, and upstream exploration:
-- **Container Runtimes & Orchestration**: Kubernetes controller patterns, declarative reconciliation, and virtualization runtimes (KubeVirt).
-- **Linux Networking & Observability**: eBPF tracing, packet filtering, and kernel bypass mechanics (Cilium).
-- **Distributed Tracing**: OpenTelemetry standards, trace context propagation, and Jaeger backends.
+### say hi
 
----
-
-## Writing
-
-Technical notes and deep dives published at [gaurbage.com](https://gaurbage.com/):
-- [Understanding Phantom Dependencies in the NPM Ecosystem](https://gaurbage.com/notes/understanding-phantom-dependencies-in-the-npm-ecosystem) — How dependency hoisting and the Node.js require algorithm introduce phantom dependencies, and how pnpm eliminates them.
-
----
-
-## Connect
-
-[Website](https://gaurbage.com/) · [GitHub](https://github.com/abhijeetgaur-dev) · [LinkedIn](https://www.linkedin.com/in/gaurabhijeet/) · [X / Twitter](https://x.com/abhijeetgaurdev) · [Email](mailto:abhijeetgaur.dev@gmail.com)
+[gaurbage.com](https://gaurbage.com/) · [LinkedIn](https://www.linkedin.com/in/gaurabhijeet/) · [X](https://x.com/abhijeetgaurdev) · [email](mailto:abhijeetgaur.dev@gmail.com)
