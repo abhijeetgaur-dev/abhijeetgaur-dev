@@ -66,7 +66,7 @@ def header_svg(prs):
         ("cmd", "status"),
         ("hot", "still building. probably shipping something at 2am"),
     ]
-    FS, LH, X0, Y0, W = 22, 37, 76, 112, 1600
+    FS, LH, X0, Y0, W = 22, 37, 60, 112, 1160
     CW = FS * 0.602
     H = Y0 + (len(rows) - 1) * LH + 70
     colors = {"out": "#8a8f97", "pr": "#9fd197", "dim": "#5d6168", "hot": "#d9b779"}
