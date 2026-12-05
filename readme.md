@@ -35,7 +35,7 @@ i also send small fixes to open source projects i use. it's the best way i know 
 ### ✍️ writing
 
 <!-- writing:start -->
-- [Understanding Phantom Dependencies in the NPM Ecosystem](https://gaurbage.com/notes/understanding-phantom-dependencies-in-the-npm-ecosystem)
+- [Understanding Phantom Dependencies in the NPM Ecosystem](https://gaurbage.com/notes/understanding-phantom-dependencies-in-the-npm-ecosystem/)
 <!-- writing:end -->
 
 ### say hi
