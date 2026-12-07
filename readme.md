@@ -11,6 +11,7 @@ i also send small fixes to open source projects i use. it's the best way i know 
 ### 🚢 recently shipped
 
 <!-- shipped:start -->
+- **meshery/meshsync**: [[MeshSync] Hot-reload the MeshSync CR watch-list without a pod restart](https://github.com/meshery/meshsync/pull/675) <sub>🔍 in review</sub>
 - **tabloy/keygate**: [fix: claim and queue dunning emails so replicas never send one twice](https://github.com/tabloy/keygate/pull/133) <sub>✅ merged</sub>
 - **kubernetes/kubernetes**: [kubectl: close file in kuberc SavePreference](https://github.com/kubernetes/kubernetes/pull/143381) <sub>✅ merged</sub>
 - **meshery/meshery**: [fix(mesheryctl): align design undeploy invalid-path error with apply and delete](https://github.com/meshery/meshery/pull/22495) <sub>🔍 in review</sub>
